@@ -41,3 +41,6 @@ The port is set to `COM3` in `mainwindow.cpp`. Change it there if your Arduino u
 `Serial.cpp` and `SerialClass.h` are based on the example
 [Arduino and C++ (for Windows)](https://web.archive.org/web/2018/https://playground.arduino.cc/Interfacing/CPPWindows)
 from the Arduino Playground.
+
+The rest of the program is my own work. [Claude](https://claude.com/claude-code) wrote this README and helped
+put the repository together.
